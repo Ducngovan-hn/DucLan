@@ -187,6 +187,11 @@ tags:
 - [[footage-xuong-2026-11-20]] — 20/11: chồng kiện bo đen/đỏ đóng gói trong kho.
 - [[footage-xuong-2026-11-21]] — 21/11: kiện bo xanh dương đóng gói.
 - [[footage-xuong-2026-11-22]] — 22/11: kiện bo đỏ/navy kẻ (đơn đỏ 591/đen 50/tím than 30).
+- [[footage-xuong-2026-11-23]] — 23/11: trang sổ doanh thu/công nợ.
+- [[footage-xuong-2026-11-25]] — 25/11: mẫu đỏ đô + chồng kiện bo đỏ/đen + navy kẻ.
+- [[footage-xuong-2026-11-26]] — 26/11: bao tải cân (A Phúc) + kiện bo (Vàng 350/trắng 100).
+- [[footage-xuong-2026-11-27]] — 27/11: chồng kiện bo đen/đỏ trong kho.
+- [[footage-xuong-2026-11-28]] — 28/11: nhiều kiện bo cân (đơn 500/S12 100, Dưa 60); xanh dương/xanh ngọc.
 
 ## So sánh
 > Bảng/trang đối chiếu hai hay nhiều thực thể/khái niệm. Nằm trong `wiki/so-sanh/`.
