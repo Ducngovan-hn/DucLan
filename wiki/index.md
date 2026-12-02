@@ -192,6 +192,8 @@ tags:
 - [[footage-xuong-2026-11-26]] — 26/11: bao tải cân (A Phúc) + kiện bo (Vàng 350/trắng 100).
 - [[footage-xuong-2026-11-27]] — 27/11: chồng kiện bo đen/đỏ trong kho.
 - [[footage-xuong-2026-11-28]] — 28/11: nhiều kiện bo cân (đơn 500/S12 100, Dưa 60); xanh dương/xanh ngọc.
+- [[footage-xuong-2026-11-30]] — 30/11: chồng kiện bo đen đóng gói.
+- [[footage-xuong-2026-12-02]] — 02/12: kiện bo navy kẻ + cân (đơn 100 bộ); đen/cam.
 
 ## So sánh
 > Bảng/trang đối chiếu hai hay nhiều thực thể/khái niệm. Nằm trong `wiki/so-sanh/`.
