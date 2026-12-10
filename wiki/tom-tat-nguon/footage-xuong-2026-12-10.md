@@ -27,5 +27,9 @@ Kho footage xưởng ngày **10/12/2026**. 4 ảnh — mẫu màu và tài liệ
   **Không trích thông tin định danh** (CCCD, số tài khoản, địa chỉ) vào wiki. Chờ anh Đức chốt
   giữ hay xử lý riêng.
 
+## Ghi nhận chi phí (từ biên lai đã đọc rồi xoá)
+- **Thanh toán XBO tháng 11/2026:** Nguyễn Hữu Tiến **8.100.000 đ** (tiền công/gia công thợ, 10/12).
+  → chờ anh Đức chốt nhập vào sổ chi phí xưởng.
+
 ## Sản phẩm xuất hiện
 - [[bo-co-polo]] — navy.
