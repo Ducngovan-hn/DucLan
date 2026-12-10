@@ -194,6 +194,10 @@ tags:
 - [[footage-xuong-2026-11-28]] — 28/11: nhiều kiện bo cân (đơn 500/S12 100, Dưa 60); xanh dương/xanh ngọc.
 - [[footage-xuong-2026-11-30]] — 30/11: chồng kiện bo đen đóng gói.
 - [[footage-xuong-2026-12-02]] — 02/12: kiện bo navy kẻ + cân (đơn 100 bộ); đen/cam.
+- [[footage-xuong-2026-12-03]] — 03/12: nhiều mẫu màu bo (xanh/đỏ kẻ/cam kẻ/xanh dương/xanh ngọc) + kiện navy.
+- [[footage-xuong-2026-12-04]] — 04/12: đơn Zalo Ms463 (cổ vịt kẻ, xanh kẻ, đỏ a Nghĩa).
+- [[footage-xuong-2026-12-07]] — 07/12: kiện bo xanh dương (đơn 450).
+- [[footage-xuong-2026-12-10]] — 10/12: mẫu navy + hợp đồng nguyên tắc HKD (tư liệu).
 
 ## So sánh
 > Bảng/trang đối chiếu hai hay nhiều thực thể/khái niệm. Nằm trong `wiki/so-sanh/`.

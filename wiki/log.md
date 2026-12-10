@@ -408,3 +408,5 @@ luu o scratchpad/backup_chiphi_soi_nhuom_do.txt. Loi nhuan sau ghi: T8 86,8tr (3
 ## [2026-11-29] ingest | footage xuong 23-28/11 (5 ngay, 13 anh): so doanh thu (23); mau do do + kien (25); bao tai A Phuc + Vang 350/trang 100 (26); kien den/do (27); nhieu kien can don 500/S12 100 + Dua 60 (28)
 
 ## [2026-12-02] ingest | footage xuong 30/11 + 02/12 (4 anh): kien bo den (30/11); kien navy ke + can don 100 bo (02/12)
+
+## [2026-12-10] ingest | footage xuong 03-10/12 (4 ngay, 14 anh): nhieu mau mau (03); don Ms463 (04); kien xanh 450 (07); mau navy + hop dong nguyen tac HKD (10)
