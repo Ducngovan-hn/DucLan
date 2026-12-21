@@ -412,3 +412,5 @@ luu o scratchpad/backup_chiphi_soi_nhuom_do.txt. Loi nhuan sau ghi: T8 86,8tr (3
 ## [2026-12-10] ingest | footage xuong 03-10/12 (4 ngay, 14 anh): nhieu mau mau (03); don Ms463 (04); kien xanh 450 (07); mau navy + hop dong nguyen tac HKD (10)
 
 ## [2026-12-10] ingest | bo sung chi phi XBO T11 8.100.000d (Nguyen Huu Tien) vao footage xuong 10/12
+
+## [2026-12-21] ingest | footage xuong 11-21/12 (6 ngay, 10 anh): nhieu don dong kien (cam/t.than/trang, tim/vang, 300 Sz36:100/Sz34:200, A Nghia, 110c); bo navy ke; chong kien den

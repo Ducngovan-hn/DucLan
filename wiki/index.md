@@ -198,6 +198,12 @@ tags:
 - [[footage-xuong-2026-12-04]] — 04/12: đơn Zalo Ms463 (cổ vịt kẻ, xanh kẻ, đỏ a Nghĩa).
 - [[footage-xuong-2026-12-07]] — 07/12: kiện bo xanh dương (đơn 450).
 - [[footage-xuong-2026-12-10]] — 10/12: mẫu navy + hợp đồng nguyên tắc HKD (tư liệu).
+- [[footage-xuong-2026-12-11]] — 11/12: kiện bo (đơn cam 60/tím than 60/trắng 90).
+- [[footage-xuong-2026-12-13]] — 13/12: bo navy kẻ trắng (cận chất vải).
+- [[footage-xuong-2026-12-14]] — 14/12: kiện bo tím/vàng (đơn tím 65/vàng 50).
+- [[footage-xuong-2026-12-16]] — 16/12: kiện navy kẻ (đơn 300) + bao tải A Nghĩa (cân).
+- [[footage-xuong-2026-12-19]] — 19/12: chồng kiện bo đen.
+- [[footage-xuong-2026-12-21]] — 21/12: kiện bo trắng + navy kẻ (đơn 110c).
 
 ## So sánh
 > Bảng/trang đối chiếu hai hay nhiều thực thể/khái niệm. Nằm trong `wiki/so-sanh/`.
