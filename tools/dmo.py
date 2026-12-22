@@ -56,7 +56,6 @@ LICH_MAC_DINH = [
     {"ten": "💰 Làm việc tạo ra tiền (xưởng dệt + content/video)", "bat_dau": "08:00", "ket_thuc": "18:00"},
     {"ten": "📚 LTTTL — 1 tiếng", "bat_dau": "19:00", "ket_thuc": "20:00"},
     {"ten": "📚 Đọc / nghe sách — 1 tiếng", "bat_dau": "20:00", "ket_thuc": "21:00"},
-    {"ten": "📚 Học tạo video — 1 tiếng", "bat_dau": "21:00", "ket_thuc": "22:00"},
     {"ten": "🧾 Kiểm đếm cuối ngày (tiền · 6 lọ · chi · khách trả hàng)", "bat_dau": "22:00", "ket_thuc": "23:00"},
     {"ten": "🌙 Đánh giá cuối ngày (% · việc tồn · 3 lời biết ơn · DMO mai)", "bat_dau": "22:00", "ket_thuc": "23:00"},
     {"ten": "🕯️ Phalon — suy ngẫm 30 phút", "bat_dau": "23:00", "ket_thuc": "23:30"},

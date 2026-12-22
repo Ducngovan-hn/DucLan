@@ -17,12 +17,11 @@
 - [ ] ⬜ Tiếng Trung — 1 tiếng: _______
 - [ ] ⬜ LTTTL — 1 tiếng: _______
 - [ ] ⬜ Đọc sách / nghe sách nói / podcast — 1 tiếng: _______
-- [ ] ⬜ Học tạo video — 1 tiếng: _______
 
 ## III. 💰 LÀM VIỆC TẠO RA TIỀN (08:00–18:00)
 
 - [ ] ⬜ Xưởng dệt: trông máy / sắp xếp cho thợ làm việc
-- [ ] ⬜ Viết content + quay video: _______ content · _______ video
+- [ ] ⬜ Tạo video: _______ video
 
 ## IV. 🧾 KIỂM ĐẾM CUỐI NGÀY (22:00–23:00)
 
